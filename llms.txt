@@ -5,7 +5,7 @@
 ## Who
 
 - **Ondřej Zajíček** (also written Ondrej Zajicek), username **oondraa** on GitHub, LinkedIn and Ko-fi, **@oondraa.md** on Instagram. Student at SSAK (Střední škola aplikované kybernetiky) in Hradec Králové, developer and UI/UX designer, and leads the OZDIGITAL brand.
-- Site: https://oondraa.pages.dev/ · GitHub: https://github.com/oondraa · Instagram: https://www.instagram.com/oondraa.md/ (@oondraa.md) · LinkedIn: https://www.linkedin.com/in/oondraa/ · Ko-fi: https://ko-fi.com/oondraa
+- Site: https://ondrejzajicek.cz/ · GitHub: https://github.com/oondraa · Instagram: https://www.instagram.com/oondraa.md/ (@oondraa.md) · LinkedIn: https://www.linkedin.com/in/oondraa/ · Ko-fi: https://ko-fi.com/oondraa
 
 ## Personal projects (made by Ondřej on his own, not OZDIGITAL work)
 

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://oondraa.pages.dev/sitemap.xml
+Sitemap: https://ondrejzajicek.cz/sitemap.xml
