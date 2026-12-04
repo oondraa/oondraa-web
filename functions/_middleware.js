@@ -5,7 +5,7 @@
 
 const CANONICAL_HOST = "ondrejzajicek.cz";
 const REDIRECT_HOSTS = new Set(["www.ondrejzajicek.cz", "oondraa.pages.dev"]);
-const VERIFICATION_FILES = /^\/(google[0-9a-f]+\.html|[0-9a-f]{32}\.txt)$/;
+const VERIFICATION_FILES = /^\/(google[0-9a-f]+(\.html)?|[0-9a-f]{32}\.txt)$/;
 
 export async function onRequest({ request, next }) {
   const url = new URL(request.url);
