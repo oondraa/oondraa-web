@@ -5,44 +5,12 @@
   const hasGsap = !!(window.gsap && window.ScrollTrigger);
 
   /* ---------- Language ---------- */
-  const EN = {
-    navWork: "Work", navAbout: "About", navTalk: "Say hi",
-    heroLede: "I build software I want to use myself.",
-    heroScroll: "Scroll",
-    statement: "I'm Ondřej Zajíček, but online mostly oondraa. I run the OZDIGITAL studio and after hours I build my own things.",
-    forkTeamKicker: "Looking for OZDIGITAL?",
-    forkTeamSub: "Our team brand for websites and apps made to order. Continue to ozdigital.pages.dev",
-    forkMeKicker: "Looking for me?",
-    forkMeTitle: "My projects",
-    forkMeSub: "Personal portfolio, apps and things I build after hours.",
-    workTitle: "Selected work",
-    sisDesc: "My school in one app. Timetable with substitutions, grades with what you need on the next test, absences watched against the 30% limit, free classrooms, lunches, and a notification when the school rewrites the timetable at 3 a.m.",
-    sisOpen: "Open the app ↗",
-    sisNote: "Unofficial student project, not affiliated with the school or the SIS authors.",
-    ozbDesc: "Your music on the big screen. Lyrics word by word the moment they're sung, in styles like the lyric edits on your feed, over the official music video or the cover's colours. For Spotify, YouTube and BluOS speakers, on your monitor, on the TV or as a screensaver.",
-    ozbDownload: "Download for Windows ↓",
-    linkProject: "Project site ↗",
-    kindWeb: "Web app", kindDesktop: "Desktop app", kindWebWin: "Web + Windows",
-    tagSaver: "Screensaver",
-    hudDesc: "A glass island in the bottom-right corner of Windows that watches every Claude Code session. When one finishes, fails or asks for permission, a card slides up and you approve it right where you are.",
-    sosacDesc: "An unofficial client for Sosáč and Streamuj.tv. A clean interface, profiles for the whole family and your own watchlist. A web app for your phone and a Windows program in Rust, with no server of its own.",
-    sosacNote: "Unofficial project, not affiliated with Sosáč or Streamuj.tv.",
-    ozbNext: "A big update is on the way: hooked straight into the Spotify API with full music control, not just play and pause.",
-    soonTitle: "On the way",
-    soonLede: "What's coming soon",
-    soonTagHw: "Hardware + software", soonTagWeb: "Web app", soonTagDesktop: "Desktop app",
-    espDesc: "What exactly it is, I'm not telling yet. You'll see when it's out. Just this much: it'll be my first published hardware project.",
-    stuDesc: "A project like OpenSISAKHK, just for every school in Hradec Králové. Your class timetable with substitutions, lunches and how packed the canteen is, free classrooms and tests shared with your class. Just an e-mail, pick your school and class and you're in.",
-    vakDesc: "A tiny browser for Windows. As small, as fast and above all as minimal as it gets. The exact opposite of today's browsers stuffed with everything.",
-    fmDesc: "A minimalist file manager with instant previews. Fast, light on RAM and the exact opposite of what File Explorer is on Windows 11 right now.",
-    supKicker: "Ko-fi",
-    supTitle: "Support me",
-    supText: "Everything you see here is free and built after hours. If any of it helped you or made you smile, you can support me on Ko-fi. Every tip goes into further development and parts for new projects.",
-    supBtn: "Support on Ko-fi",
-    contactKicker: "Got an idea, a job or just a question?",
-    contactBig: "Say hi",
-    cursorOpen: "Open", cursorMail: "Write",
-  };
+  // anglické texty jsou v index.html (<script id="i18n-en">), úpravy z adminu v <script id="i18n-en-obsah">
+  const esc = (s) => String(s).replace(/[&<>"]/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[ch]);
+  const readJson = (id) => { try { return JSON.parse(document.getElementById(id).textContent); } catch (e) { return {}; } };
+  const EN = readJson("i18n-en");
+  const enObsah = readJson("i18n-en-obsah");
+  Object.keys(enObsah).forEach((k) => { if (typeof enObsah[k] === "string") EN[k] = esc(enObsah[k]); });
   const CS = { cursorOpen: "Otevřít", cursorMail: "Napsat" };
   document.querySelectorAll("[data-i18n]").forEach((el) => { CS[el.dataset.i18n] = el.innerHTML; });
 
@@ -71,7 +39,7 @@
   /* ---------- Statement: words light up as you scroll ---------- */
   const statement = document.querySelector("[data-words]");
   function splitWords() {
-    statement.innerHTML = statement.textContent.trim().split(/\s+/).map((w) => `<span class="w">${w}</span>`).join(" ");
+    statement.innerHTML = statement.textContent.trim().split(/\s+/).map((w) => `<span class="w">${esc(w)}</span>`).join(" ");
   }
   let wordTween;
   function buildWordReveal() {

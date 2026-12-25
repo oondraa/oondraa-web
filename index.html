@@ -35,6 +35,53 @@
 <link rel="preload" href="fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <script>document.documentElement.classList.add("js")</script>
+<script id="i18n-en" type="application/json">
+{
+  "navWork": "Work",
+  "navAbout": "About",
+  "navTalk": "Say hi",
+  "heroLede": "I build software I want to use myself.",
+  "heroScroll": "Scroll",
+  "statement": "I'm Ondřej Zajíček, but online mostly oondraa. I run the OZDIGITAL studio and after hours I build my own things.",
+  "forkTeamKicker": "Looking for OZDIGITAL?",
+  "forkTeamSub": "Our team brand for websites and apps made to order. Continue to ozdigital.pages.dev",
+  "forkMeKicker": "Looking for me?",
+  "forkMeTitle": "My projects",
+  "forkMeSub": "Personal portfolio, apps and things I build after hours.",
+  "workTitle": "Selected work",
+  "sisDesc": "My school in one app. Timetable with substitutions, grades with what you need on the next test, absences watched against the 30% limit, free classrooms, lunches, and a notification when the school rewrites the timetable at 3 a.m.",
+  "sisOpen": "Open the app ↗",
+  "sisNote": "Unofficial student project, not affiliated with the school or the SIS authors.",
+  "ozbDesc": "Your music on the big screen. Lyrics word by word the moment they're sung, in styles like the lyric edits on your feed, over the official music video or the cover's colours. For Spotify, YouTube and BluOS speakers, on your monitor, on the TV or as a screensaver.",
+  "ozbDownload": "Download for Windows ↓",
+  "linkProject": "Project site ↗",
+  "kindWeb": "Web app",
+  "kindDesktop": "Desktop app",
+  "kindWebWin": "Web + Windows",
+  "tagSaver": "Screensaver",
+  "hudDesc": "A glass island in the bottom-right corner of Windows that watches every Claude Code session. When one finishes, fails or asks for permission, a card slides up and you approve it right where you are.",
+  "sosacDesc": "An unofficial client for Sosáč and Streamuj.tv. A clean interface, profiles for the whole family and your own watchlist. A web app for your phone and a Windows program in Rust, with no server of its own.",
+  "sosacNote": "Unofficial project, not affiliated with Sosáč or Streamuj.tv.",
+  "ozbNext": "A big update is on the way: hooked straight into the Spotify API with full music control, not just play and pause.",
+  "soonTitle": "On the way",
+  "soonLede": "What's coming soon",
+  "soonTagHw": "Hardware + software",
+  "soonTagWeb": "Web app",
+  "soonTagDesktop": "Desktop app",
+  "espDesc": "What exactly it is, I'm not telling yet. You'll see when it's out. Just this much: it'll be my first published hardware project.",
+  "stuDesc": "A project like OpenSISAKHK, just for every school in Hradec Králové. Your class timetable with substitutions, lunches and how packed the canteen is, free classrooms and tests shared with your class. Just an e-mail, pick your school and class and you're in.",
+  "vakDesc": "A tiny browser for Windows. As small, as fast and above all as minimal as it gets. The exact opposite of today's browsers stuffed with everything.",
+  "fmDesc": "A minimalist file manager with instant previews. Fast, light on RAM and the exact opposite of what File Explorer is on Windows 11 right now.",
+  "supKicker": "Ko-fi",
+  "supTitle": "Support me",
+  "supText": "Everything you see here is free and built after hours. If any of it helped you or made you smile, you can support me on Ko-fi. Every tip goes into further development and parts for new projects.",
+  "supBtn": "Support on Ko-fi",
+  "contactKicker": "Got an idea, a job or just a question?",
+  "contactBig": "Say hi",
+  "cursorOpen": "Open",
+  "cursorMail": "Write"
+}
+</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -144,7 +191,7 @@
       <div class="halftone" data-halftone aria-hidden="true"><canvas></canvas></div>
       <div class="hero-foot">
         <div>
-          <h1 class="hero-name"><span class="mask"><span>Ondřej Zajíček</span></span></h1>
+          <h1 class="hero-name"><span class="mask"><span data-i18n="heroName">Ondřej Zajíček</span></span></h1>
           <p class="hero-lede"><span class="mask"><span data-i18n="heroLede">Dělám software, který chci sám používat.</span></span></p>
         </div>
         <a href="#work" class="scroll-cue" aria-label="Posunout na projekty"><span data-i18n="heroScroll">Scrolluj</span><i></i></a>
@@ -179,7 +226,7 @@
           <div class="project-bar"><span class="project-n">01</span><span><span data-i18n="kindWeb">Webová appka</span> · 2026</span></div>
           <div class="project-head">
             <img src="assets/sis-icon.svg" alt="" width="40" height="40">
-            <h3>OpenSISAKHK</h3>
+            <h3 data-i18n="sisName">OpenSISAKHK</h3>
           </div>
           <a href="https://oondraa.github.io/OpenSISAKHK/" target="_blank" rel="noopener" class="project-media" data-cursor-key="cursorOpen" style="--tint:#f0a560">
             <video data-src="assets/sis-promo-720.mp4" poster="assets/sis-poster.jpg" muted loop playsinline preload="none" aria-label="Ukázka OpenSISAKHK"></video>
@@ -198,7 +245,7 @@
           <div class="project-bar"><span class="project-n">02</span><span><span data-i18n="kindDesktop">Desktopová appka</span> · 2026</span></div>
           <div class="project-head">
             <img src="assets/ozbeat-icon.png" alt="" width="40" height="40">
-            <h3>OZBEAT</h3>
+            <h3 data-i18n="ozbName">OZBEAT</h3>
           </div>
           <a href="https://oondraa.github.io/OZBEAT/" target="_blank" rel="noopener" class="project-media" data-cursor-key="cursorOpen" style="--tint:#1a1414">
             <video data-src="assets/ozbeat-promo-720.mp4" poster="assets/ozbeat-poster.jpg" muted loop playsinline preload="none" aria-label="Ukázka OZBEAT"></video>
@@ -217,7 +264,7 @@
           <div class="project-bar"><span class="project-n">03</span><span><span data-i18n="kindDesktop">Desktopová appka</span> · 2026</span></div>
           <div class="project-head">
             <img src="assets/hud-icon.svg" alt="" width="40" height="40">
-            <h3>ClaudeHUD</h3>
+            <h3 data-i18n="hudName">ClaudeHUD</h3>
           </div>
           <a href="https://oondraa.github.io/ClaudeHUD/" target="_blank" rel="noopener" class="project-media" data-cursor-key="cursorOpen" style="--tint:#15172a;--origin:100% 60%">
             <video data-src="assets/hud-promo-720.mp4" poster="assets/hud-poster.jpg" muted loop playsinline preload="none" aria-label="Ukázka ClaudeHUD"></video>
@@ -235,7 +282,7 @@
           <div class="project-bar"><span class="project-n">04</span><span data-i18n="kindWebWin">Web + Windows</span></div>
           <div class="project-head">
             <img src="assets/sosac-icon.svg" alt="" width="40" height="40">
-            <h3>OpenSosacTV</h3>
+            <h3 data-i18n="sosacName">OpenSosacTV</h3>
           </div>
           <a href="https://oondraa.github.io/OpenSosacTV/" target="_blank" rel="noopener" class="project-media" data-cursor-key="cursorOpen" style="--tint:#050505">
             <img src="assets/sosac-poster.jpg" alt="" loading="lazy" width="960" height="720">
@@ -262,7 +309,7 @@
         <li class="soon-item">
           <span class="soon-n">01</span>
           <div class="soon-head">
-            <h3>ESPDeck</h3>
+            <h3 data-i18n="espName">ESPDeck</h3>
             <span class="soon-tag" data-i18n="soonTagHw">Hardware + software</span>
           </div>
           <div class="soon-body">
@@ -272,7 +319,7 @@
         <li class="soon-item">
           <span class="soon-n">02</span>
           <div class="soon-head">
-            <h3>OpenŠtudent</h3>
+            <h3 data-i18n="stuName">OpenŠtudent</h3>
             <span class="soon-tag" data-i18n="soonTagWeb">Webová appka</span>
           </div>
           <div class="soon-body">
@@ -282,7 +329,7 @@
         <li class="soon-item">
           <span class="soon-n">03</span>
           <div class="soon-head">
-            <h3>Vakua</h3>
+            <h3 data-i18n="vakName">Vakua</h3>
             <span class="soon-tag" data-i18n="soonTagDesktop">Desktopová appka</span>
           </div>
           <div class="soon-body">
@@ -292,7 +339,7 @@
         <li class="soon-item">
           <span class="soon-n">04</span>
           <div class="soon-head">
-            <h3>OZFileManager</h3>
+            <h3 data-i18n="fmName">OZFileManager</h3>
             <span class="soon-tag" data-i18n="soonTagDesktop">Desktopová appka</span>
           </div>
           <div class="soon-body">
