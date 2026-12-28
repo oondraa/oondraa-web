@@ -1,26 +1,21 @@
 <!DOCTYPE html>
-<html lang="cs">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>oondraa – Ondřej Zajíček, vývojář a designér z Hradce Králové</title>
-<meta name="description" content="Ondřej Zajíček (oondraa), student SSAK a vývojář z Hradce Králové. Vede OZDIGITAL a dělá vlastní appky jako OZBEAT a OpenSISAKHK. Instagram @oondraa.md, LinkedIn a GitHub oondraa.">
+<html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>oondraa – Ondřej Zajíček, vývojář a designér z Hradce Králové</title>
+<meta name="description" content="Ondřej Zajíček (oondraa), student SSAK a vývojář z Hradce Králové. Dělá vlastní appky jako OpenKyberna a OZBEAT. Instagram @oondraa.md, LinkedIn a GitHub oondraa.">
 <meta name="author" content="Ondřej Zajíček">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="me" href="https://www.instagram.com/oondraa.md/">
 <link rel="me" href="https://github.com/oondraa">
 <link rel="me" href="https://www.linkedin.com/in/oondraa/">
-<link rel="me" href="https://ko-fi.com/oondraa">
 <link rel="canonical" href="https://ondrejzajicek.cz/">
-<meta name="theme-color" content="#0c0c10">
+<meta name="theme-color" content="#df111f">
 <meta name="google-site-verification" content="_32wsVGGe5f-wQmV3JNHidjf2FFxtTUGBHmsqvZ1kDk">
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="oondraa">
 <meta property="og:locale" content="cs_CZ">
 <meta property="og:title" content="Ondřej Zajíček – vývojář a designér z Hradce Králové">
-<meta property="og:description" content="Dělám software, který chci sám používat. OZBEAT, OpenSISAKHK, ClaudeHUD a další. Instagram @oondraa.md.">
+<meta property="og:description" content="Dělám software, který chci sám používat. OpenKyberna, OZBEAT a OpenSosacTV. Instagram @oondraa.md.">
 <meta property="og:url" content="https://ondrejzajicek.cz/">
-<meta property="og:image" content="https://ondrejzajicek.cz/assets/og.jpg">
+<meta property="og:image" content="https://ondrejzajicek.cz/assets/og-2.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Ondřej Zajíček · oondraa">
@@ -30,377 +25,183 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Ondřej Zajíček – vývojář a designér z Hradce Králové">
 <meta name="twitter:description" content="Dělám software, který chci sám používat. Instagram @oondraa.md · GitHub oondraa · LinkedIn in/oondraa">
-<meta name="twitter:image" content="https://ondrejzajicek.cz/assets/og.jpg">
+<meta name="twitter:image" content="https://ondrejzajicek.cz/assets/og-2.jpg">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preload" href="fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
-<script>document.documentElement.classList.add("js")</script>
-<script id="i18n-en" type="application/json">
-{
-  "navWork": "Work",
-  "navAbout": "About",
-  "navTalk": "Say hi",
-  "heroLede": "I build software I want to use myself.",
-  "heroScroll": "Scroll",
-  "statement": "I'm Ondřej Zajíček, but online mostly oondraa. I run the OZDIGITAL studio and after hours I build my own things.",
-  "forkTeamKicker": "Looking for OZDIGITAL?",
-  "forkTeamSub": "Our team brand for websites and apps made to order. Continue to ozdigital.pages.dev",
-  "forkMeKicker": "Looking for me?",
-  "forkMeTitle": "My projects",
-  "forkMeSub": "Personal portfolio, apps and things I build after hours.",
-  "workTitle": "Selected work",
-  "sisDesc": "My school in one app. Timetable with substitutions, grades with what you need on the next test, absences watched against the 30% limit, free classrooms, lunches, and a notification when the school rewrites the timetable at 3 a.m.",
-  "sisOpen": "Open the app ↗",
-  "sisNote": "Unofficial student project, not affiliated with the school or the SIS authors.",
-  "ozbDesc": "Your music on the big screen. Lyrics word by word the moment they're sung, in styles like the lyric edits on your feed, over the official music video or the cover's colours. For Spotify, YouTube and BluOS speakers, on your monitor, on the TV or as a screensaver.",
-  "ozbDownload": "Download for Windows ↓",
-  "linkProject": "Project site ↗",
-  "kindWeb": "Web app",
-  "kindDesktop": "Desktop app",
-  "kindWebWin": "Web + Windows",
-  "tagSaver": "Screensaver",
-  "hudDesc": "A glass island in the bottom-right corner of Windows that watches every Claude Code session. When one finishes, fails or asks for permission, a card slides up and you approve it right where you are.",
-  "sosacDesc": "An unofficial client for Sosáč and Streamuj.tv. A clean interface, profiles for the whole family and your own watchlist. A web app for your phone and a Windows program in Rust, with no server of its own.",
-  "sosacNote": "Unofficial project, not affiliated with Sosáč or Streamuj.tv.",
-  "ozbNext": "A big update is on the way: hooked straight into the Spotify API with full music control, not just play and pause.",
-  "soonTitle": "On the way",
-  "soonLede": "What's coming soon",
-  "soonTagHw": "Hardware + software",
-  "soonTagWeb": "Web app",
-  "soonTagDesktop": "Desktop app",
-  "espDesc": "What exactly it is, I'm not telling yet. You'll see when it's out. Just this much: it'll be my first published hardware project.",
-  "stuDesc": "A project like OpenSISAKHK, just for every school in Hradec Králové. Your class timetable with substitutions, lunches and how packed the canteen is, free classrooms and tests shared with your class. Just an e-mail, pick your school and class and you're in.",
-  "vakDesc": "A tiny browser for Windows. As small, as fast and above all as minimal as it gets. The exact opposite of today's browsers stuffed with everything.",
-  "fmDesc": "A minimalist file manager with instant previews. Fast, light on RAM and the exact opposite of what File Explorer is on Windows 11 right now.",
-  "supKicker": "Ko-fi",
-  "supTitle": "Support me",
-  "supText": "Everything you see here is free and built after hours. If any of it helped you or made you smile, you can support me on Ko-fi. Every tip goes into further development and parts for new projects.",
-  "supBtn": "Support on Ko-fi",
-  "contactKicker": "Got an idea, a job or just a question?",
-  "contactBig": "Say hi",
-  "cursorOpen": "Open",
-  "cursorMail": "Write"
-}
-</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebSite",
-      "@id": "https://ondrejzajicek.cz/#website",
-      "url": "https://ondrejzajicek.cz/",
-      "name": "oondraa",
-      "alternateName": "Ondřej Zajíček",
-      "inLanguage": "cs",
-      "publisher": { "@id": "https://ondrejzajicek.cz/#person" }
-    },
-    {
-      "@type": "ProfilePage",
-      "@id": "https://ondrejzajicek.cz/#profile",
-      "url": "https://ondrejzajicek.cz/",
-      "name": "Ondřej Zajíček – vývojář a designér z Hradce Králové",
-      "inLanguage": "cs",
-      "dateModified": "2026-12-04",
-      "isPartOf": { "@id": "https://ondrejzajicek.cz/#website" },
-      "mainEntity": { "@id": "https://ondrejzajicek.cz/#person" }
-    },
-    {
-      "@type": "Person",
-      "@id": "https://ondrejzajicek.cz/#person",
-      "name": "Ondřej Zajíček",
-      "givenName": "Ondřej",
-      "familyName": "Zajíček",
-      "alternateName": ["oondraa", "oondraa.md", "Ondrej Zajicek", "Ondra Zajíček"],
-      "url": "https://ondrejzajicek.cz/",
-      "image": "https://ozdigital.pages.dev/assets/team-ondrej.png",
-      "knowsLanguage": ["cs", "en"],
-      "affiliation": { "@type": "EducationalOrganization", "name": "Střední škola aplikované kybernetiky (SSAK)", "alternateName": ["SSAK", "Kyberna"], "address": { "@type": "PostalAddress", "addressLocality": "Hradec Králové", "addressCountry": "CZ" } },
-      "email": "mailto:o.zajicek12@gmail.com",
-      "jobTitle": "Student, vývojář a UI/UX designér, vedoucí OZDIGITAL",
-      "description": "Student SSAK, vývojář a UI/UX designér z Hradce Králové. Na Instagramu @oondraa.md. Po večerech dělá vlastní aplikace (OpenSISAKHK, OZBEAT, ClaudeHUD, OpenSosacTV) a s týmem vede OZDIGITAL, značku pro weby a aplikace na zakázku pod myNEST s.r.o.",
-      "homeLocation": { "@type": "Place", "name": "Hradec Králové", "address": { "@type": "PostalAddress", "addressLocality": "Hradec Králové", "addressRegion": "Královéhradecký kraj", "addressCountry": "CZ" } },
-      "address": { "@type": "PostalAddress", "addressLocality": "Hradec Králové", "addressRegion": "Královéhradecký kraj", "addressCountry": "CZ" },
-      "knowsAbout": ["Vývoj webových aplikací", "UI/UX design", "TypeScript", "Rust", "WebGL", "Cloudflare Workers", "Neuronové sítě"],
-      "worksFor": { "@type": "Organization", "@id": "https://ozdigital.pages.dev/#org", "name": "OZDIGITAL", "url": "https://ozdigital.pages.dev/", "parentOrganization": { "@type": "Organization", "name": "myNEST s.r.o.", "taxID": "28855884" } },
-      "sameAs": [
-        "https://www.instagram.com/oondraa.md/",
-        "https://github.com/oondraa",
-        "https://www.linkedin.com/in/oondraa/",
-        "https://ko-fi.com/oondraa",
-        "https://ozdigital.pages.dev/"
-      ]
-    },
-    {
-      "@type": "SoftwareApplication",
-      "@id": "https://oondraa.github.io/OpenSISAKHK/#app",
-      "name": "OpenSISAKHK",
-      "description": "Osobní projekt: neoficiální studentská appka k SIS Kyberny. Není to projekt OZDIGITAL.",
-      "sameAs": ["https://github.com/oondraa/OpenSISAKHK"],
-      "url": "https://oondraa.github.io/OpenSISAKHK/",
-      "applicationCategory": "EducationalApplication",
-      "operatingSystem": "Web",
-      "author": { "@id": "https://ondrejzajicek.cz/#person" }
-    },
-    {
-      "@type": "SoftwareApplication",
-      "name": "OZBEAT",
-      "url": "https://oondraa.github.io/OZBEAT/",
-      "applicationCategory": "MultimediaApplication",
-      "operatingSystem": "Windows",
-      "author": { "@id": "https://ondrejzajicek.cz/#person" }
-    },
-    {
-      "@type": "SoftwareApplication",
-      "name": "ClaudeHUD",
-      "url": "https://oondraa.github.io/ClaudeHUD/",
-      "applicationCategory": "DeveloperApplication",
-      "operatingSystem": "Windows",
-      "author": { "@id": "https://ondrejzajicek.cz/#person" }
-    },
-    {
-      "@type": "SoftwareApplication",
-      "name": "OpenSosacTV",
-      "url": "https://oondraa.github.io/OpenSosacTV/",
-      "applicationCategory": "MultimediaApplication",
-      "operatingSystem": "Web, Windows",
-      "author": { "@id": "https://ondrejzajicek.cz/#person" }
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://ondrejzajicek.cz/#website",
+   "url": "https://ondrejzajicek.cz/",
+   "name": "oondraa",
+   "alternateName": "Ondřej Zajíček",
+   "inLanguage": "cs",
+   "publisher": {
+    "@id": "https://ondrejzajicek.cz/#person"
+   }
+  },
+  {
+   "@type": "ProfilePage",
+   "@id": "https://ondrejzajicek.cz/#profile",
+   "url": "https://ondrejzajicek.cz/",
+   "name": "Ondřej Zajíček – vývojář a designér z Hradce Králové",
+   "inLanguage": "cs",
+   "dateModified": "2026-12-29",
+   "isPartOf": {
+    "@id": "https://ondrejzajicek.cz/#website"
+   },
+   "mainEntity": {
+    "@id": "https://ondrejzajicek.cz/#person"
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://ondrejzajicek.cz/#person",
+   "name": "Ondřej Zajíček",
+   "givenName": "Ondřej",
+   "familyName": "Zajíček",
+   "alternateName": [
+    "oondraa",
+    "oondraa.md",
+    "Ondrej Zajicek",
+    "Ondra Zajíček"
+   ],
+   "url": "https://ondrejzajicek.cz/",
+   "knowsLanguage": [
+    "cs",
+    "en"
+   ],
+   "affiliation": {
+    "@type": "EducationalOrganization",
+    "name": "Střední škola aplikované kybernetiky (SSAK)",
+    "alternateName": [
+     "SSAK",
+     "Kyberna"
+    ],
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Hradec Králové",
+     "addressCountry": "CZ"
     }
-  ]
+   },
+   "email": "mailto:o.zajicek12@gmail.com",
+   "jobTitle": "Student, vývojář a UI/UX designér",
+   "description": "Student SSAK, vývojář a UI/UX designér z Hradce Králové. Na Instagramu @oondraa.md. Po večerech dělá vlastní aplikace (OpenKyberna, OZBEAT, OpenSosacTV).",
+   "homeLocation": {
+    "@type": "Place",
+    "name": "Hradec Králové",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Hradec Králové",
+     "addressRegion": "Královéhradecký kraj",
+     "addressCountry": "CZ"
+    }
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Hradec Králové",
+    "addressRegion": "Královéhradecký kraj",
+    "addressCountry": "CZ"
+   },
+   "knowsAbout": [
+    "Vývoj webových aplikací",
+    "UI/UX design",
+    "TypeScript",
+    "Rust",
+    "WebGL",
+    "Cloudflare Workers",
+    "Neuronové sítě"
+   ],
+   "sameAs": [
+    "https://www.instagram.com/oondraa.md/",
+    "https://github.com/oondraa",
+    "https://www.linkedin.com/in/oondraa/"
+   ]
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://openkyberna.cz/#app",
+   "name": "OpenKyberna",
+   "description": "Osobní projekt: neoficiální studentská appka k SIS Kyberny.",
+   "sameAs": [
+    "https://github.com/oondraa/OpenSISAKHK"
+   ],
+   "url": "https://openkyberna.cz/",
+   "applicationCategory": "EducationalApplication",
+   "operatingSystem": "Web",
+   "author": {
+    "@id": "https://ondrejzajicek.cz/#person"
+   },
+   "alternateName": "OpenSISAKHK"
+  },
+  {
+   "@type": "SoftwareApplication",
+   "name": "OZBEAT",
+   "url": "https://oondraa.github.io/OZBEAT/",
+   "applicationCategory": "MultimediaApplication",
+   "operatingSystem": "Windows",
+   "author": {
+    "@id": "https://ondrejzajicek.cz/#person"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "name": "OpenSosacTV",
+   "url": "https://oondraa.github.io/OpenSosacTV/",
+   "applicationCategory": "MultimediaApplication",
+   "operatingSystem": "Web, Windows",
+   "author": {
+    "@id": "https://ondrejzajicek.cz/#person"
+   }
+  }
+ ]
 }
 </script>
-</head>
-<body>
-  <div class="loader" aria-hidden="true"><span class="loader-num">0</span></div>
-  <div class="cursor" aria-hidden="true"><span class="cursor-label"></span></div>
-
-  <header class="nav">
-    <a href="#top" class="logo" aria-label="oondraa, na začátek">oondraa<span class="dot">.</span></a>
-    <nav aria-label="Hlavní">
-      <a href="#work" data-i18n="navWork">Práce</a>
-      <a href="#about" data-i18n="navAbout">O mně</a>
-    </nav>
-    <div class="nav-end">
-      <button class="lang" type="button" aria-label="Switch to English">EN</button>
-      <a href="#contact" class="pill" data-i18n="navTalk">Napiš mi</a>
-    </div>
-  </header>
-
-  <main id="top">
-    <section class="hero">
-      <div class="halftone" data-halftone aria-hidden="true"><canvas></canvas></div>
-      <div class="hero-foot">
-        <div>
-          <h1 class="hero-name"><span class="mask"><span data-i18n="heroName">Ondřej Zajíček</span></span></h1>
-          <p class="hero-lede"><span class="mask"><span data-i18n="heroLede">Dělám software, který chci sám používat.</span></span></p>
-        </div>
-        <a href="#work" class="scroll-cue" aria-label="Posunout na projekty"><span data-i18n="heroScroll">Scrolluj</span><i></i></a>
-      </div>
-    </section>
-
-    <section class="statement" id="about">
-      <p class="statement-text" data-words data-i18n="statement">Jsem Ondřej Zajíček, ale na internetu spíš oondraa. Vedu studio OZDIGITAL a po večerech stavím vlastní věci.</p>
-
-      <nav class="fork" aria-label="Kam dál">
-        <a href="https://ozdigital.pages.dev/" class="fork-card fork-team" data-cursor-key="cursorOpen">
-          <span class="fork-kicker" data-i18n="forkTeamKicker">Hledáš OZDIGITAL?</span>
-          <span class="fork-title"><span>OZDIGITAL</span><i aria-hidden="true">↗</i></span>
-          <span class="fork-sub" data-i18n="forkTeamSub">Naše týmová značka pro weby a aplikace na zakázku. Pokračuj na ozdigital.pages.dev</span>
-        </a>
-        <a href="#work" class="fork-card fork-me">
-          <span class="fork-kicker" data-i18n="forkMeKicker">Hledáš mě?</span>
-          <span class="fork-title"><span data-i18n="forkMeTitle">Moje projekty</span><i aria-hidden="true">↓</i></span>
-          <span class="fork-sub" data-i18n="forkMeSub">Osobní portfolio, aplikace a věci, co dělám po večerech.</span>
-        </a>
-      </nav>
-    </section>
-
-    <section class="work" id="work">
-      <div class="sec-head">
-        <h2 class="sec-title"><span class="mask"><span data-i18n="workTitle">Vybraná práce</span></span></h2>
-        <span class="sec-count">04</span>
-      </div>
-
-      <div class="projects">
-        <article class="project">
-          <div class="project-bar"><span class="project-n">01</span><span><span data-i18n="kindWeb">Webová appka</span> · 2026</span></div>
-          <div class="project-head">
-            <img src="assets/sis-icon.svg" alt="" width="40" height="40">
-            <h3 data-i18n="sisName">OpenSISAKHK</h3>
-          </div>
-          <a href="https://oondraa.github.io/OpenSISAKHK/" target="_blank" rel="noopener" class="project-media" data-cursor-key="cursorOpen" style="--tint:#f0a560">
-            <video data-src="assets/sis-promo-720.mp4" poster="assets/sis-poster.jpg" muted loop playsinline preload="none" aria-label="Ukázka OpenSISAKHK"></video>
-          </a>
-          <div class="project-body">
-            <p data-i18n="sisDesc">Kyberna v jedné appce. Rozvrh se suplováním, známky s výpočtem, co potřebuješ z další písemky, absence s hlídáním 30% hranice, volné učebny, obědy a notifikace, když škola ve tři ráno přepíše rozvrh.</p>
-            <div class="project-links">
-              <a href="https://opensisakhk.opensisakhk.workers.dev" target="_blank" rel="noopener" data-i18n="sisOpen">Otevřít appku ↗</a>
-              <a href="https://github.com/oondraa/OpenSISAKHK" target="_blank" rel="noopener">GitHub ↗</a>
-            </div>
-            <p class="fine" data-i18n="sisNote">Neoficiální studentský projekt, není spojený se školou ani s autory SIS.</p>
-          </div>
-        </article>
-
-        <article class="project">
-          <div class="project-bar"><span class="project-n">02</span><span><span data-i18n="kindDesktop">Desktopová appka</span> · 2026</span></div>
-          <div class="project-head">
-            <img src="assets/ozbeat-icon.png" alt="" width="40" height="40">
-            <h3 data-i18n="ozbName">OZBEAT</h3>
-          </div>
-          <a href="https://oondraa.github.io/OZBEAT/" target="_blank" rel="noopener" class="project-media" data-cursor-key="cursorOpen" style="--tint:#1a1414">
-            <video data-src="assets/ozbeat-promo-720.mp4" poster="assets/ozbeat-poster.jpg" muted loop playsinline preload="none" aria-label="Ukázka OZBEAT"></video>
-          </a>
-          <div class="project-body">
-            <p data-i18n="ozbDesc">Tvoje hudba na velké obrazovce. Text slovo po slovu přesně ve chvíli, kdy zazní, ve stylech jako editky z feedu, přes oficiální videoklip nebo barvy obalu. Pro Spotify, YouTube i reproduktory BluOS, na monitoru, na televizi i jako spořič.</p>
-            <div class="project-links">
-              <a href="https://oondraa.github.io/OZBEAT/" target="_blank" rel="noopener" data-i18n="linkProject">Web projektu ↗</a>
-              <a href="https://github.com/oondraa/OZBEAT/releases/latest/download/OZBEAT.exe" data-i18n="ozbDownload">Stáhnout pro Windows ↓</a>
-            </div>
-            <p class="soon-note"><span class="soon-dot" aria-hidden="true"></span><span data-i18n="ozbNext">Chystá se velká aktualizace: napojení přímo na Spotify API a plnohodnotné ovládání hudby, ne jen přehrát a pauza.</span></p>
-          </div>
-        </article>
-
-        <article class="project">
-          <div class="project-bar"><span class="project-n">03</span><span><span data-i18n="kindDesktop">Desktopová appka</span> · 2026</span></div>
-          <div class="project-head">
-            <img src="assets/hud-icon.svg" alt="" width="40" height="40">
-            <h3 data-i18n="hudName">ClaudeHUD</h3>
-          </div>
-          <a href="https://oondraa.github.io/ClaudeHUD/" target="_blank" rel="noopener" class="project-media" data-cursor-key="cursorOpen" style="--tint:#15172a;--origin:100% 60%">
-            <video data-src="assets/hud-promo-720.mp4" poster="assets/hud-poster.jpg" muted loop playsinline preload="none" aria-label="Ukázka ClaudeHUD"></video>
-          </a>
-          <div class="project-body">
-            <p data-i18n="hudDesc">Skleněný ostrůvek v pravém dolním rohu Windows, který hlídá všechny relace Claude Code. Když některá doběhne, spadne nebo chce povolení, vyjede karta a schválíš to rovnou tam, kde právě jsi.</p>
-            <div class="project-links">
-              <a href="https://oondraa.github.io/ClaudeHUD/" target="_blank" rel="noopener" data-i18n="linkProject">Web projektu ↗</a>
-              <a href="https://github.com/oondraa/ClaudeHUD" target="_blank" rel="noopener">GitHub ↗</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="project">
-          <div class="project-bar"><span class="project-n">04</span><span data-i18n="kindWebWin">Web + Windows</span></div>
-          <div class="project-head">
-            <img src="assets/sosac-icon.svg" alt="" width="40" height="40">
-            <h3 data-i18n="sosacName">OpenSosacTV</h3>
-          </div>
-          <a href="https://oondraa.github.io/OpenSosacTV/" target="_blank" rel="noopener" class="project-media" data-cursor-key="cursorOpen" style="--tint:#050505">
-            <img src="assets/sosac-poster.jpg" alt="" loading="lazy" width="960" height="720">
-          </a>
-          <div class="project-body">
-            <p data-i18n="sosacDesc">Neoficiální klient pro Sosáč a Streamuj.tv. Čisté rozhraní, profily pro celou rodinu a vlastní seznam „Chci vidět“. Jako webová appka do telefonu i jako program pro Windows v Rustu, bez vlastního serveru.</p>
-            <div class="project-links">
-              <a href="https://oondraa.github.io/OpenSosacTV/" target="_blank" rel="noopener" data-i18n="sisOpen">Otevřít appku ↗</a>
-              <a href="https://github.com/oondraa/OpenSosacTV" target="_blank" rel="noopener">GitHub ↗</a>
-            </div>
-            <p class="fine" data-i18n="sosacNote">Neoficiální projekt, není spojený se Sosáčem ani se Streamuj.tv.</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="soon" id="soon">
-      <div class="sec-head">
-        <h2 class="sec-title"><span class="mask"><span data-i18n="soonTitle">Na cestě</span></span></h2>
-        <span class="sec-count sec-lede" data-i18n="soonLede">Co se chystá a brzy vyjde</span>
-      </div>
-
-      <ol class="soon-list">
-        <li class="soon-item">
-          <span class="soon-n">01</span>
-          <div class="soon-head">
-            <h3 data-i18n="espName">ESPDeck</h3>
-            <span class="soon-tag" data-i18n="soonTagHw">Hardware + software</span>
-          </div>
-          <div class="soon-body">
-            <p data-i18n="espDesc">Co to přesně je, zatím neprozradím. Uvidíte, až to vyjde. Jen tolik: bude to můj první zveřejněnej hardwarovej projekt.</p>
-          </div>
-        </li>
-        <li class="soon-item">
-          <span class="soon-n">02</span>
-          <div class="soon-head">
-            <h3 data-i18n="stuName">OpenŠtudent</h3>
-            <span class="soon-tag" data-i18n="soonTagWeb">Webová appka</span>
-          </div>
-          <div class="soon-body">
-            <p data-i18n="stuDesc">Projekt jako OpenSISAKHK, akorát pro všechny školy v Hradci Králové. Rozvrh tvojí třídy se suplováním, obědy a jak moc je plná menza, volný učebny a testy sdílený se třídou. Stačí e-mail, vybereš školu a třídu a jedeš.</p>
-          </div>
-        </li>
-        <li class="soon-item">
-          <span class="soon-n">03</span>
-          <div class="soon-head">
-            <h3 data-i18n="vakName">Vakua</h3>
-            <span class="soon-tag" data-i18n="soonTagDesktop">Desktopová appka</span>
-          </div>
-          <div class="soon-body">
-            <p data-i18n="vakDesc">Malej prohlížeč pro Windows. Co nejmenší, co nejrychlejší a hlavně minimalistickej. Přesnej opak dnešních prohlížečů, který jsou nacpaný vším možným.</p>
-          </div>
-        </li>
-        <li class="soon-item">
-          <span class="soon-n">04</span>
-          <div class="soon-head">
-            <h3 data-i18n="fmName">OZFileManager</h3>
-            <span class="soon-tag" data-i18n="soonTagDesktop">Desktopová appka</span>
-          </div>
-          <div class="soon-body">
-            <p data-i18n="fmDesc">Minimalistickej správce souborů s bleskovýma náhledama. Rychlej, úspornej na RAMku a přesnej opak toho, co je dneska Průzkumník souborů ve Windows 11.</p>
-          </div>
-        </li>
-      </ol>
-    </section>
-
-    <section class="support" id="support">
-      <div class="support-inner">
-        <p class="support-kicker" data-i18n="supKicker">Ko-fi</p>
-        <h2 class="support-title"><span class="mask"><span data-i18n="supTitle">Podpoř mě</span></span></h2>
-        <p class="support-text" data-i18n="supText">Všechno, co tu vidíš, je zdarma a vzniká po večerech. Jestli ti něco z toho pomohlo nebo udělalo radost, můžeš mě podpořit na Ko-fi. Každý příspěvek jde do dalšího vývoje a do součástek na nové projekty.</p>
-        <a href="https://ko-fi.com/oondraa" target="_blank" rel="noopener" class="support-btn" data-cursor-key="cursorOpen"><span data-i18n="supBtn">Podpořit na Ko-fi</span><span aria-hidden="true">↗</span></a>
-      </div>
-    </section>
-
-    <section class="marquee" aria-hidden="true">
-      <div class="marquee-track"><span>oondraa — software — design — oondraa — software — design — </span><span>oondraa — software — design — oondraa — software — design — </span></div>
-    </section>
-
-  </main>
-
-  <footer class="contact" id="contact">
-    <canvas class="ink-gl" aria-hidden="true"></canvas>
-    <div class="ink-bg" aria-hidden="true">
-      <span>OONDRAA OONDRAA OONDRAA OONDRAA</span>
-      <span>OONDRAA OONDRAA OONDRAA OONDRAA</span>
-      <span>OONDRAA OONDRAA OONDRAA OONDRAA</span>
-      <span>OONDRAA OONDRAA OONDRAA OONDRAA</span>
-      <span>OONDRAA OONDRAA OONDRAA OONDRAA</span>
-      <span>OONDRAA OONDRAA OONDRAA OONDRAA</span>
-    </div>
-    <div class="contact-inner">
-      <p class="contact-kicker" data-i18n="contactKicker">Máš nápad, práci nebo jen otázku?</p>
-      <a href="mailto:o.zajicek12@gmail.com" class="contact-big" data-cursor-key="cursorMail">
-        <span class="mask"><span data-i18n="contactBig">Napiš mi</span></span>
-        <span class="contact-arrow" aria-hidden="true">→</span>
-      </a>
-      <a href="mailto:o.zajicek12@gmail.com" class="contact-mail">o.zajicek12@gmail.com</a>
-      <div class="contact-foot">
-        <ul class="socials" aria-label="Kde mě najdeš">
-          <li><a href="https://www.instagram.com/oondraa.md/" target="_blank" rel="me noopener" class="social social-ig"><i class="ph ph-instagram-logo" aria-hidden="true"></i><span><b>Instagram</b><small>@oondraa.md</small></span></a></li>
-          <li><a href="https://github.com/oondraa" target="_blank" rel="me noopener" class="social social-gh"><i class="ph ph-github-logo" aria-hidden="true"></i><span><b>GitHub</b><small>oondraa</small></span></a></li>
-          <li><a href="https://www.linkedin.com/in/oondraa/" target="_blank" rel="me noopener" class="social social-li"><i class="ph ph-linkedin-logo" aria-hidden="true"></i><span><b>LinkedIn</b><small>in/oondraa</small></span></a></li>
-          <li><a href="https://ozdigital.pages.dev/" target="_blank" rel="noopener" class="social social-oz"><i class="ph ph-globe-simple" aria-hidden="true"></i><span><b>OZDIGITAL</b><small>ozdigital.pages.dev</small></span></a></li>
-          <li><a href="https://ko-fi.com/oondraa" target="_blank" rel="me noopener" class="social social-kofi"><i class="ph ph-coffee" aria-hidden="true"></i><span><b>Ko-fi</b><small>ko-fi.com/oondraa</small></span></a></li>
-          <li><a href="mailto:o.zajicek12@gmail.com" class="social social-mail"><i class="ph ph-envelope-simple" aria-hidden="true"></i><span><b>E-mail</b><small>o.zajicek12@gmail.com</small></span></a></li>
-        </ul>
-        <p class="copy">© 2026 Ondřej Zajíček</p>
-      </div>
-    </div>
-  </footer>
-
-  <script src="vendor/gsap.min.js" defer></script>
-  <script src="vendor/ScrollTrigger.min.js" defer></script>
-  <script src="vendor/lenis.min.js" defer></script>
-  <script src="halftone.js" defer></script>
-  <script src="ink.js" defer></script>
-  <script src="main.js" defer></script>
-  <script src="scrollbar.js" defer></script>
-</body>
-</html>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&display=swap">
+<style>
+@font-face{font-family:Ph;src:url(assets/icons/phosphor-social.woff2) format("woff2")}
+:root{--k:#0b0001;--bg:#df111f}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg);scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{color:var(--k);font:600 20px/1.4 Archivo,Arial,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+a:focus-visible{outline:3px solid var(--k);outline-offset:4px}
+section{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:90px 20px;position:relative}
+h1,h2{font-weight:900;font-stretch:125%;text-transform:uppercase;letter-spacing:-.035em;line-height:.92;font-size:min(9vw,24vh)}
+p{margin-top:clamp(18px,2vw,30px);max-width:52ch;text-wrap:balance}
+.s{font-size:16px;margin-top:14px}
+h2.dom{font-size:min(7.7vw,24vh)}h2 a:hover{text-decoration:underline;text-decoration-thickness:.08em;text-underline-offset:.12em}
+video{display:block;background:#000;height:min(50svh,560px);width:auto;max-width:100%;aspect-ratio:3/2;object-fit:cover;margin-top:clamp(20px,3svh,34px)}
+#ozbeat{padding:60px 20px}#ozbeat h2{font-size:min(9vw,15svh)}#ozbeat p{margin-top:20px}#ozbeat .go{margin-top:8px}
+.go{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 28px;margin-top:14px}
+.go a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+.go a:hover{text-decoration-thickness:4px}
+.soc{position:absolute;left:0;right:0;bottom:24px;display:flex;justify-content:center;gap:4px 28px;flex-wrap:wrap}
+.soc a{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:15px}
+.soc i{font:400 25px/1 Ph}
+@media(max-width:700px){body{font-size:18px}h1,h2,#ozbeat h2{font-size:12.6vw}h2.dom{font-size:10.2vw}video{width:calc(100% + 40px);max-width:none;height:auto;margin-inline:-20px}.soc{gap:4px 20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<main>
+<section id="top" data-c="#df111f"><h1>oondraa</h1><p data-i18n="uvodText">Jsem Ondřej Zajíček. Dělám software, který chci sám používat.</p><nav class="go" aria-label="Obsah"><a href="#openkyberna">OpenKyberna</a><a href="#ozbeat">OZBEAT</a><a href="#opensosactv">OpenSosacTV</a><a href="#kontakt">Napiš mi</a></nav><div class="soc"><a href="https://www.instagram.com/oondraa.md/" rel="me"><i aria-hidden="true">&#xe2d0;</i>Instagram</a><a href="https://github.com/oondraa" rel="me"><i aria-hidden="true">&#xe576;</i>GitHub</a><a href="https://www.linkedin.com/in/oondraa/" rel="me"><i aria-hidden="true">&#xe2ee;</i>LinkedIn</a></div></section>
+<section id="openkyberna" data-c="#ff5a1f"><h2 class="dom"><a href="https://openkyberna.cz">Open<wbr>Kyberna.cz</a></h2><p data-i18n="kybText">Kyberna je moje střední škola v Hradci Králové. Tahle appka ti hned ukáže, kam máš jít, kolik hodin si ještě můžeš dovolit vynechat a co je k obědu. A když škola ve tři ráno přepíše rozvrh, přijde ti notifikace.</p><p class="s" data-i18n="kybNote">Neoficiální studentský projekt.</p></section>
+<section id="ozbeat" data-c="#2d8cff"><h2>OZBEAT</h2><video src="assets/ozbeat-ukazka.mp4" poster="assets/ozbeat-ukazka.jpg" muted loop playsinline preload="metadata" width="1080" height="720" aria-label="Ukázka OZBEAT: slova naskakují přes celou obrazovku, pak záběr z pokoje"></video><p data-i18n="ozbText">Pustíš hudbu jako vždycky a OZBEAT ji ukáže přes celou obrazovku. Text naskakuje slovo po slovu, přesně když zazní. Umí Spotify, YouTube i reproduktory BluOS.</p><div class="go"><a href="https://github.com/oondraa/OZBEAT/releases/latest/download/OZBEAT.exe" data-i18n="ozbStahnout">Stáhnout pro Windows</a><a href="https://oondraa.github.io/OZBEAT/" data-i18n="ozbWeb">Web projektu</a></div></section>
+<section id="opensosactv" data-c="#ffb347"><h2><a href="https://oondraa.github.io/OpenSosacTV/">Open<wbr>SosacTV</a></h2><p data-i18n="sosacText">Neoficiální wrapper pro Sosáč TV. Stejný obsah, jen v mnohem přehlednějším rozhraní.</p><div class="go"><a href="https://oondraa.github.io/OpenSosacTV/" data-i18n="sosacOpen">Otevřít OpenSosacTV</a></div></section>
+<section id="kontakt" data-c="#df111f"><h2>Napiš mi</h2><div class="go" style="margin-top:clamp(18px,2vw,30px)"><a href="mailto:o.zajicek12@gmail.com">o.zajicek12@gmail.com</a></div><div class="soc"><a href="https://www.instagram.com/oondraa.md/" rel="me"><i aria-hidden="true">&#xe2d0;</i>Instagram</a><a href="https://github.com/oondraa" rel="me"><i aria-hidden="true">&#xe576;</i>GitHub</a><a href="https://www.linkedin.com/in/oondraa/" rel="me"><i aria-hidden="true">&#xe2ee;</i>LinkedIn</a></div></section>
+</main>
+<script>
+{
+// barva pozadí se prolíná mezi projekty podle scrollu
+const S=[...document.querySelectorAll('section')],C=S.map(s=>[1,3,5].map(i=>(parseInt(s.dataset.c.slice(i,i+2),16)/255)**2.2));
+function paint(){const m=scrollY+innerHeight/2;let i=S.findIndex(s=>m<s.offsetTop+s.offsetHeight+innerHeight*.35);if(i<0)i=S.length-1;const j=Math.min(S.length-1,i+1),e=S[i].offsetTop+S[i].offsetHeight;let t=Math.min(1,Math.max(0,(m-e+innerHeight*.35)/(innerHeight*.7)));t=t*t*(3-2*t);
+document.documentElement.style.setProperty('--bg',`rgb(${C[i].map((v,k)=>Math.round((v+(C[j][k]-v)*t)**(1/2.2)*255))})`)}
+// video běží jen když je vidět
+const v=document.querySelector('video');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)new IntersectionObserver(e=>e[0].isIntersecting?v.play().catch(()=>{}):v.pause(),{threshold:.3}).observe(v);else v.controls=true;
+addEventListener('scroll',paint,{passive:true});addEventListener('resize',paint);paint();
+}
+</script></body></html>

@@ -11,35 +11,18 @@ const MAX_SEO = 300;
 
 // hezčí názvy polí pro admin (co tu není, ukáže se klíč)
 const LABELS = {
-  navWork: "Menu: Práce", navAbout: "Menu: O mně", navTalk: "Tlačítko v menu",
-  heroName: "Jméno", heroLede: "Podtitul", heroScroll: "Výzva ke scrollu",
-  statement: "Úvodní věta (rozsvěcí se po slovech)",
-  forkTeamKicker: "OZDIGITAL karta: nadpisek", forkTeamSub: "OZDIGITAL karta: popis",
-  forkMeKicker: "Moje karta: nadpisek", forkMeTitle: "Moje karta: nadpis", forkMeSub: "Moje karta: popis",
-  workTitle: "Nadpis sekce",
-  kindWeb: "Druh: webová appka", kindDesktop: "Druh: desktopová appka", kindWebWin: "Druh: web + Windows",
-  sisName: "OpenSISAKHK: název", sisDesc: "OpenSISAKHK: popis", sisOpen: "Odkaz „Otevřít appku“", sisNote: "OpenSISAKHK: poznámka",
-  ozbName: "OZBEAT: název", ozbDesc: "OZBEAT: popis", ozbDownload: "OZBEAT: odkaz ke stažení", ozbNext: "OZBEAT: co se chystá",
-  linkProject: "Odkaz „Web projektu“",
-  hudName: "ClaudeHUD: název", hudDesc: "ClaudeHUD: popis",
-  sosacName: "OpenSosacTV: název", sosacDesc: "OpenSosacTV: popis", sosacNote: "OpenSosacTV: poznámka",
-  soonTitle: "Nadpis sekce", soonLede: "Podnadpis sekce",
-  soonTagHw: "Štítek: hardware", soonTagWeb: "Štítek: webová appka", soonTagDesktop: "Štítek: desktopová appka",
-  espName: "1. název", espDesc: "1. popis", stuName: "2. název", stuDesc: "2. popis",
-  vakName: "3. název", vakDesc: "3. popis", fmName: "4. název", fmDesc: "4. popis",
-  supKicker: "Nadpisek", supTitle: "Nadpis", supText: "Text", supBtn: "Tlačítko",
-  contactKicker: "Nadpisek", contactBig: "Velký nápis",
+  uvodText: "Věta pod jménem",
+  kybText: "Popis", kybNote: "Poznámka",
+  ozbText: "Popis", ozbStahnout: "Odkaz ke stažení", ozbWeb: "Odkaz na web projektu",
+  sosacText: "Popis", sosacOpen: "Odkaz na appku",
   seoTitle: "Titulek stránky (záložka, Google)", seoDesc: "Popis pro Google",
 };
 
 const SECTIONS = [
-  { sel: "header", name: "Menu" },
-  { sel: "section.hero", name: "Úvod" },
-  { sel: "section.statement", name: "O mně" },
-  { sel: "section.work", name: "Vybraná práce" },
-  { sel: "section.soon", name: "Na cestě" },
-  { sel: "section.support", name: "Podpora (Ko-fi)" },
-  { sel: "footer", name: "Kontakt" },
+  { sel: "section#top", name: "Úvod" },
+  { sel: "section#openkyberna", name: "OpenKyberna" },
+  { sel: "section#ozbeat", name: "OZBEAT" },
+  { sel: "section#opensosactv", name: "OpenSosacTV" },
 ];
 
 export async function loadObsah(env) {

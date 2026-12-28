@@ -57,7 +57,7 @@ float noise(vec2 p) {
   return mix(mix(hash(i), hash(i + vec2(1.0, 0.0)), f.x), mix(hash(i + vec2(0.0, 1.0)), hash(i + vec2(1.0, 1.0)), f.x), f.y);
 }
 
-// Oil-on-glass colours, all in Ondra's blue family: deep navy, OZDIGITAL blue, sky, ice cyan, looping.
+// Oil-on-glass colours, all in Ondra's blue family: deep navy, bright blue, sky, ice cyan, looping.
 vec3 iri(float x) {
   x = fract(x) * 4.0;
   vec3 a = vec3(0.05, 0.12, 0.55), b = vec3(0.09, 0.38, 0.94), c = vec3(0.16, 0.59, 1.0), d = vec3(0.55, 0.85, 1.0);

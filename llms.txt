@@ -1,32 +1,17 @@
 # oondraa
 
-> Personal site of Ondřej Zajíček, online "oondraa": a developer and designer from Hradec Králové, Czech Republic. Lists his personal projects and links to OZDIGITAL, the team brand he runs.
+> Personal site of Ondřej Zajíček, online "oondraa": a developer and designer from Hradec Králové, Czech Republic. Lists his personal projects.
 
 ## Who
 
-- **Ondřej Zajíček** (also written Ondrej Zajicek), username **oondraa** on GitHub, LinkedIn and Ko-fi, **@oondraa.md** on Instagram. Student at SSAK (Střední škola aplikované kybernetiky) in Hradec Králové, developer and UI/UX designer, and leads the OZDIGITAL brand.
-- Site: https://ondrejzajicek.cz/ · GitHub: https://github.com/oondraa · Instagram: https://www.instagram.com/oondraa.md/ (@oondraa.md) · LinkedIn: https://www.linkedin.com/in/oondraa/ · Ko-fi: https://ko-fi.com/oondraa
+- **Ondřej Zajíček** (also written Ondrej Zajicek), username **oondraa** on GitHub and LinkedIn, **@oondraa.md** on Instagram. Student at SSAK (Střední škola aplikované kybernetiky) in Hradec Králové, developer and UI/UX designer.
+- Site: https://ondrejzajicek.cz/ · GitHub: https://github.com/oondraa · Instagram: https://www.instagram.com/oondraa.md/ (@oondraa.md) · LinkedIn: https://www.linkedin.com/in/oondraa/
 
-## Personal projects (made by Ondřej on his own, not OZDIGITAL work)
+## Personal projects
 
-- **OpenSISAKHK**: unofficial student app for the SIS (KybernaIS) system of Kyberna, SŠ a VOŠ aplikované kybernetiky Hradec Králové. Timetable with substitutions, grades, absences, lunches, free classrooms. Site: https://oondraa.github.io/OpenSISAKHK/ · Code: https://github.com/oondraa/OpenSISAKHK. Not affiliated with the school.
+- **OpenKyberna** (formerly OpenSISAKHK): unofficial student app for the SIS (KybernaIS) system of Kyberna, SŠ a VOŠ aplikované kybernetiky Hradec Králové. Timetable with substitutions, grades, absences, lunches, free classrooms. Site: https://openkyberna.cz/ · Code: https://github.com/oondraa/OpenSISAKHK. Not affiliated with the school.
 - **OZBEAT**: word-by-word synced lyrics over music videos for Spotify, YouTube and BluOS, as a Windows app and screensaver. https://oondraa.github.io/OZBEAT/
-- **ClaudeHUD**: Windows overlay that watches Claude Code sessions. https://oondraa.github.io/ClaudeHUD/
-- **OpenSosacTV**: unofficial client for Sosáč and Streamuj.tv, web and Windows. https://oondraa.github.io/OpenSosacTV/
-
-## Coming soon
-
-- **ESPDeck**: hardware + software project, details not public yet. Will be his first published hardware project.
-- **OpenŠtudent**: like OpenSISAKHK, but for every school in Hradec Králové.
-- **Vakua**: a small, fast, minimalist web browser for Windows.
-- **OZFileManager**: a minimalist file manager for Windows with instant previews, light on RAM.
-- **OZBEAT** big update: direct Spotify API integration with full playback control.
-
-## OZDIGITAL
-
-- **OZDIGITAL** is a brand of three developers (Ondřej Zajíček, Adam Bukač, Tomáš Dotzauer) that builds websites, web apps and automation to order. Site: https://ozdigital.pages.dev/
-- It is a brand, not a separate company. Contracts and invoicing are handled by **myNEST s.r.o.**, IČO 28855884, Hradec Králové.
-- The personal projects above are not OZDIGITAL products.
+- **OpenSosacTV**: unofficial wrapper UI for Sosáč and Streamuj.tv, web and Windows. https://oondraa.github.io/OpenSosacTV/
 
 ## Not to be confused with
 

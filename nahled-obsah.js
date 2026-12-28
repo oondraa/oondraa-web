@@ -1,4 +1,4 @@
-// Živý náhled pro editor obsahu v OZDIGITAL System. Načte se jen s ?nahled=1 (přidá ho _middleware.js).
+// Živý náhled pro editor obsahu v adminu. Načte se jen s ?nahled=1 (přidá ho _middleware.js).
 // Editor posílá rozpracované texty přes postMessage, tady se jen přepíšou v DOM (textContent, žádné HTML).
 // Nic neukládá: uložení jde z adminu na /api/obsah s tajným klíčem.
 (function () {
